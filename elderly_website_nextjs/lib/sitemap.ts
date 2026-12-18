@@ -28,8 +28,8 @@ export const MARKETING_SITEMAP: readonly SitemapPage[] = [
   { path: "/how-elderly-wellness-works/", title: "How It Works", group: "Pages", changeFrequency: "monthly", priority: 0.9, lastModified: "2026-09-08" },
   { path: "/locations/chennai/", title: "Serving Chennai", group: "Pages", changeFrequency: "weekly", priority: 0.8, lastModified: "2026-09-08" },
   { path: "/contact/", title: "Contact / Book Care", group: "Pages", changeFrequency: "monthly", priority: 0.8, lastModified: "2026-09-08" },
-  { path: "/blogs/", title: "Blog", group: "Pages", changeFrequency: "weekly", priority: 0.7, lastModified: "2026-09-08" },
-  { path: "/site-map/", title: "Sitemap", group: "Pages", changeFrequency: "weekly", priority: 0.3, lastModified: "2026-11-04" },
+  { path: "/blogs/", title: "Blog", group: "Pages", changeFrequency: "weekly", priority: 0.7, lastModified: "2026-12-18" },
+  { path: "/site-map/", title: "Sitemap", group: "Pages", changeFrequency: "weekly", priority: 0.3, lastModified: "2026-12-18" },
   {
     path: "/physiotherapy-rehabilitation-at-home/",
     title: "Physiotherapy & Rehabilitation",

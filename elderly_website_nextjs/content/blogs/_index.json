@@ -1,5 +1,95 @@
 [
   {
+    "slug": "bedridden-patient-care-at-home",
+    "title": "Bedridden Patient Care at Home: A Simple Family Guide | Elderly Wellness",
+    "description": "Bedridden patient care at home made simple: hygiene, feeding, turning, bedsore prevention, warning signs and when your family may need a home nurse.",
+    "image": "/images/blogs/bedridden-patient-care-at-home.png",
+    "publishedTime": "2026-12-16T18:00:00.000000+00:00",
+    "modifiedTime": "2026-12-18T10:00:00.000000+00:00",
+    "path": "/blogs/bedridden-patient-care-at-home/"
+  },
+  {
+    "slug": "home-nurse-for-elderly-nurse-or-caretaker",
+    "title": "Home Nurse for Elderly: Nurse or Caretaker? How to Choose | Elderly Wellness",
+    "description": "Need a home nurse for elderly parents or a caretaker? Compare duties and training, learn what qualifications to check and choose the right care at home.",
+    "image": "/images/blogs/home-nurse-for-elderly-nurse-or-caretaker.png",
+    "publishedTime": "2026-12-16T17:00:00.000000+00:00",
+    "modifiedTime": "2026-12-18T10:00:00.000000+00:00",
+    "path": "/blogs/home-nurse-for-elderly-nurse-or-caretaker/"
+  },
+  {
+    "slug": "elderly-parents-living-alone-safety",
+    "title": "Elderly Parents Living Alone: How to Keep Them Safe | Elderly Wellness",
+    "description": "Elderly parents living alone? Use this simple guide to home safety, fall prevention, medicines, daily check-ins, loneliness and when to get care at home.",
+    "image": "/images/blogs/elderly-parents-living-alone-safety.png",
+    "publishedTime": "2026-12-16T16:00:00.000000+00:00",
+    "modifiedTime": "2026-12-18T10:00:00.000000+00:00",
+    "path": "/blogs/elderly-parents-living-alone-safety/"
+  },
+  {
+    "slug": "knee-pain-in-old-age",
+    "title": "Knee Pain in Old Age: What Actually Helps Seniors | Elderly Wellness",
+    "description": "Knee pain in old age can be eased. Learn common causes, warning signs, safe knee exercises for seniors, how physiotherapy helps and when to see a doctor.",
+    "image": "/images/blogs/knee-pain-in-old-age.png",
+    "publishedTime": "2026-12-16T15:00:00.000000+00:00",
+    "modifiedTime": "2026-12-18T10:00:00.000000+00:00",
+    "path": "/blogs/knee-pain-in-old-age/"
+  },
+  {
+    "slug": "walker-vs-walking-stick-for-elderly",
+    "title": "Walker for Elderly vs Walking Stick: Which Fits Your Parent? | Elderly Wellness",
+    "description": "Walker for elderly or walking stick? Learn the differences, when each helps, how to check the fit and when to see a doctor or physiotherapist first.",
+    "image": "/images/blogs/walker-vs-walking-stick-for-elderly.png",
+    "publishedTime": "2026-12-16T14:00:00.000000+00:00",
+    "modifiedTime": "2026-12-18T10:00:00.000000+00:00",
+    "path": "/blogs/walker-vs-walking-stick-for-elderly/"
+  },
+  {
+    "slug": "loss-of-appetite-in-elderly",
+    "title": "Loss of Appetite in Elderly Parents: Causes & What to Do | Elderly Wellness",
+    "description": "Loss of appetite in elderly parents has many causes. Learn the warning signs, easy Indian foods, tips for chewing problems and when to see a doctor.",
+    "image": "/images/blogs/loss-of-appetite-in-elderly.png",
+    "publishedTime": "2026-12-16T13:00:00.000000+00:00",
+    "modifiedTime": "2026-12-18T10:00:00.000000+00:00",
+    "path": "/blogs/loss-of-appetite-in-elderly/"
+  },
+  {
+    "slug": "confusion-after-surgery-in-elderly",
+    "title": "Confusion After Surgery in Elderly: Causes, Signs & Care | Elderly Wellness",
+    "description": "Confusion after surgery in elderly parents should not be ignored. Learn the signs of delirium, causes, home care tips and when to seek urgent help.",
+    "image": "/images/blogs/confusion-after-surgery-in-elderly.png",
+    "publishedTime": "2026-12-16T12:00:00.000000+00:00",
+    "modifiedTime": "2026-12-18T10:00:00.000000+00:00",
+    "path": "/blogs/confusion-after-surgery-in-elderly/"
+  },
+  {
+    "slug": "diabetic-foot-care-for-seniors",
+    "title": "Diabetic Foot Care for Seniors: Prevent Wounds at Home | Elderly Wellness",
+    "description": "Diabetic foot care at home for seniors: daily checks, safe washing, footwear, nail care, warning signs and when to see a doctor. A guide for Indian families.",
+    "image": "/images/blogs/diabetic-foot-care-for-seniors.png",
+    "publishedTime": "2026-12-16T11:00:00.000000+00:00",
+    "modifiedTime": "2026-12-18T10:00:00.000000+00:00",
+    "path": "/blogs/diabetic-foot-care-for-seniors/"
+  },
+  {
+    "slug": "catheter-care-at-home",
+    "title": "Catheter Care at Home: A Simple Family Guide for Seniors | Elderly Wellness",
+    "description": "Catheter care at home for elderly parents: hygiene, drainage bag position, warning signs and when to call a doctor. A simple guide for Indian families.",
+    "image": "/images/blogs/catheter-care-at-home.png",
+    "publishedTime": "2026-12-16T10:00:00.000000+00:00",
+    "modifiedTime": "2026-12-18T10:00:00.000000+00:00",
+    "path": "/blogs/catheter-care-at-home/"
+  },
+  {
+    "slug": "dehydration-in-elderly",
+    "title": "Dehydration in Elderly: Signs Families Often Miss | Elderly Wellness",
+    "description": "Dehydration in elderly parents is easy to miss. Learn the early signs, why seniors drink less, hydration tips with Indian foods, and when to call a doctor.",
+    "image": "/images/blogs/dehydration-in-elderly.png",
+    "publishedTime": "2026-12-16T09:00:00.000000+00:00",
+    "modifiedTime": "2026-12-18T10:00:00.000000+00:00",
+    "path": "/blogs/dehydration-in-elderly/"
+  },
+  {
     "slug": "pillars-of-quality-elderly-nursing-care",
     "title": "Quality Elderly Nursing Care: Compassion, Safety, Expertise | Elderly Wellness",
     "description": "What makes elderly nursing care truly good? Explore the pillars of compassion, safety and medical expertise, and how doorstep nursing in Chennai supports your parent.",
@@ -65,7 +155,7 @@
   {
     "slug": "physiotherapy-after-knee-hip-replacement-seniors-guide",
     "title": "Physiotherapy After Knee or Hip Replacement: A Week-by-Week Guide for Seniors | Elderly Wellness",
-    "description": "A week-by-week physiotherapy roadmap for seniors recovering from knee or hip replacement \u2014 recovery milestones, home exercises, and when to seek professional support.",
+    "description": "A week-by-week physiotherapy roadmap for seniors recovering from knee or hip replacement — recovery milestones, home exercises, and when to seek professional support.",
     "image": "/images/blogs/physiotherapy-after-knee-hip-replacement-seniors-guide.png",
     "publishedTime": "2026-09-18T09:00:00.000000+00:00",
     "modifiedTime": "2026-09-18T09:00:00.000000+00:00",
@@ -74,7 +164,7 @@
   {
     "slug": "doorstep-nursing-chennai-procedures-at-home",
     "title": "Doorstep Nursing in Chennai: Which Procedures Can Be Done at Home? | Elderly Wellness",
-    "description": "From wound care to post-operative monitoring \u2014 find out exactly which nursing procedures can be safely done at home in Chennai, and which still need a hospital visit.",
+    "description": "From wound care to post-operative monitoring — find out exactly which nursing procedures can be safely done at home in Chennai, and which still need a hospital visit.",
     "image": "/images/blogs/doorstep-nursing-chennai-procedures-at-home.png",
     "publishedTime": "2026-09-17T09:00:00.000000+00:00",
     "modifiedTime": "2026-09-17T09:00:00.000000+00:00",
@@ -83,7 +173,7 @@
   {
     "slug": "benefits-of-professional-geriatric-care-services",
     "title": "Benefits of Professional Geriatric Care Services | The Elderly Wellness",
-    "description": "Discover the key benefits of professional geriatric care services \u2014 personalised support, medication management, home safety, and peace of mind for families.",
+    "description": "Discover the key benefits of professional geriatric care services — personalised support, medication management, home safety, and peace of mind for families.",
     "image": "/images/blogs/benefits-of-professional-geriatric-care-services-the-elderly-wellness.png",
     "publishedTime": "2026-09-16T10:00:00+00:00",
     "modifiedTime": "2026-09-16T10:00:00+00:00",
@@ -101,7 +191,7 @@
   {
     "slug": "home-physiotherapy-vs-clinic-visits-seniors",
     "title": "Home Physiotherapy vs Clinic Visits: What Works Better for Seniors? | Elderly Wellness",
-    "description": "Comparing home physiotherapy and clinic visits for elderly patients \u2014 cost, comfort, recovery speed, and which option truly supports senior mobility and independence.",
+    "description": "Comparing home physiotherapy and clinic visits for elderly patients — cost, comfort, recovery speed, and which option truly supports senior mobility and independence.",
     "image": "/images/blogs/home-physiotherapy-vs-clinic-visits-seniors.png",
     "publishedTime": "2026-09-16T09:00:00.000000+00:00",
     "modifiedTime": "2026-09-16T09:00:00.000000+00:00",
@@ -217,7 +307,7 @@
   },
   {
     "slug": "heres-why-regular-checkups-matter-so-much-for-seniors",
-    "title": "Here\u2019s Why Regular Checkups Matter So Much for Seniors - Elderly Wellness",
+    "title": "Here’s Why Regular Checkups Matter So Much for Seniors - Elderly Wellness",
     "description": "Ensuring good quality of life and optimal health is an important aspect of the elderly population. As this population is growing significantly, it is",
     "image": "/blogs/wp-content/uploads/2025/06/Seniors-Regular-Checkups.png",
     "publishedTime": "2025-06-03T10:12:58+00:00",
@@ -343,8 +433,8 @@
   },
   {
     "slug": "alzheimers-and-dementia-care-services-for-senior-citizens",
-    "title": "Providing Alzheimer\u2019s and Dementia Care Services for Senior Citizens - Elderly Wellness",
-    "description": "It is observed that senior citizens have to deal with dementia and Alzheimer\u2019s with their increasing age, making their daily living more challenging. As the",
+    "title": "Providing Alzheimer’s and Dementia Care Services for Senior Citizens - Elderly Wellness",
+    "description": "It is observed that senior citizens have to deal with dementia and Alzheimer’s with their increasing age, making their daily living more challenging. As the",
     "image": "/blogs/wp-content/uploads/2025/04/alzheimers-and-dementia-care-services-for-senior-citizens.png",
     "publishedTime": "2025-04-10T11:08:09+00:00",
     "modifiedTime": "2025-04-10T11:11:13+00:00",
@@ -398,7 +488,7 @@
   {
     "slug": "how-elderly-wellness-works",
     "title": "How Elderly Wellness Works? Elderly Care at Home | Elderly Wellness",
-    "description": "Elderly Wellness is not just another caregiving service; it\u2019s a platform that connects families with professional, trained, and compassionate caregivers who specialize in elderly care.",
+    "description": "Elderly Wellness is not just another caregiving service; it’s a platform that connects families with professional, trained, and compassionate caregivers who specialize in elderly care.",
     "image": "/blogs/wp-content/uploads/2025/04/elderly-wellness-works.png",
     "publishedTime": "2025-04-08T18:37:38+00:00",
     "modifiedTime": "2025-05-26T12:12:52+00:00",
@@ -406,7 +496,7 @@
   },
   {
     "slug": "how-to-increase-sodium-levels-in-elderly-at-home",
-    "title": "How to Increase Sodium Levels in Elderly at Home?: A Caregiver\u2019s Guide to Health and Wellness - Elderly Wellness",
+    "title": "How to Increase Sodium Levels in Elderly at Home?: A Caregiver’s Guide to Health and Wellness - Elderly Wellness",
     "description": "As our loved ones age, their health needs change. One of the most important factors to monitor is their sodium levels. Sodium plays a critical role in",
     "image": "/blogs/wp-content/uploads/2025/04/How-to-Increase-Sodium-Levels-in-Elderly-at-Home.png",
     "publishedTime": "2025-04-08T18:20:24+00:00",
@@ -416,7 +506,7 @@
   {
     "slug": "what-is-caregivers",
     "title": "What is Caregivers?: Duties, Responsibilities, and Benefits",
-    "description": "What is a Caregiver? Individual who offers assistance to someone who can\u2019t fully manage their daily activities due to illness, or physical or mental disability.",
+    "description": "What is a Caregiver? Individual who offers assistance to someone who can’t fully manage their daily activities due to illness, or physical or mental disability.",
     "image": "/blogs/wp-content/uploads/2025/04/What-is-Caregivers.jpg",
     "publishedTime": "2025-04-08T12:39:39+00:00",
     "modifiedTime": "2025-05-26T13:35:06+00:00",

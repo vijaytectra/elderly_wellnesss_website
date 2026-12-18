@@ -191,7 +191,7 @@ export default async function BlogArticlePage({ params }: BlogPageProps) {
                 <div className="relative mt-6 aspect-[16/9] w-full overflow-hidden rounded-[var(--radius-lg)] bg-[color:var(--color-muted)]">
                   <Image
                     src={heroImage}
-                    alt={meta.title}
+                    alt={meta.imageAlt || meta.title}
                     fill
                     priority
                     quality={95}

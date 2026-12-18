@@ -20,6 +20,7 @@ export interface BlogMeta {
   description: string;
   canonical: string;
   ogImage: string;
+  imageAlt?: string;
   /** Share-context title. Set by lib/blog-seo.ts. */
   ogTitle?: string;
   /** Share-context description. Set by lib/blog-seo.ts. */
@@ -171,13 +172,86 @@ export function getBlogTocItems(tocHtml: string | null): BlogTocItem[] {
   return items;
 }
 
+const RELATED_BLOG_SLUGS: Readonly<Record<string, readonly string[]>> = {
+  "bedridden-patient-care-at-home": [
+    "home-nurse-for-elderly-nurse-or-caretaker",
+    "catheter-care-at-home",
+    "post-hospital-recovery-care-at-home-chennai",
+  ],
+  "home-nurse-for-elderly-nurse-or-caretaker": [
+    "bedridden-patient-care-at-home",
+    "pillars-of-quality-elderly-nursing-care",
+    "doorstep-nursing-chennai-procedures-at-home",
+  ],
+  "elderly-parents-living-alone-safety": [
+    "fall-prevention-home-safety-checklist-elderly-chennai",
+    "nri-family-guide-elder-care-chennai",
+    "loneliness-mental-wellbeing-elderly-parents",
+  ],
+  "knee-pain-in-old-age": [
+    "walker-vs-walking-stick-for-elderly",
+    "physiotherapy-after-knee-hip-replacement-seniors-guide",
+    "home-physiotherapy-vs-clinic-visits-seniors",
+  ],
+  "walker-vs-walking-stick-for-elderly": [
+    "knee-pain-in-old-age",
+    "fall-prevention-home-safety-checklist-elderly-chennai",
+    "mobility-rehabilitation-seniors-after-stroke-or-injury",
+  ],
+  "loss-of-appetite-in-elderly": [
+    "dehydration-in-elderly",
+    "nutritious-diets-for-senior-health",
+    "medication-management-seniors-multiple-medicines-family-guide",
+  ],
+  "confusion-after-surgery-in-elderly": [
+    "dehydration-in-elderly",
+    "post-hospital-recovery-care-at-home-chennai",
+    "early-signs-of-dementia-in-elderly-parents",
+  ],
+  "diabetic-foot-care-for-seniors": [
+    "chronic-condition-management-elderly-geriatric-care-plan",
+    "doorstep-nursing-chennai-procedures-at-home",
+    "walker-vs-walking-stick-for-elderly",
+  ],
+  "catheter-care-at-home": [
+    "bedridden-patient-care-at-home",
+    "dehydration-in-elderly",
+    "home-nurse-for-elderly-nurse-or-caretaker",
+  ],
+  "dehydration-in-elderly": [
+    "loss-of-appetite-in-elderly",
+    "confusion-after-surgery-in-elderly",
+    "catheter-care-at-home",
+  ],
+};
+
 /**
- * Return up to `count` blog entries that are not `excludeSlug`, in
- * newest-first order. Used for the "related posts" strip and the
- * homepage's latest-3 section.
+ * Return up to `count` blog entries that are not `excludeSlug`.
+ * Uses curated topic matches when available, then fills with newest-first posts.
  */
 export function getRelatedBlogs(excludeSlug: string, count: number): readonly BlogIndexEntry[] {
-  return INDEX.filter((e) => e.slug !== excludeSlug).slice(0, count);
+  const preferred = RELATED_BLOG_SLUGS[excludeSlug] ?? [];
+  const picked: BlogIndexEntry[] = [];
+  const seen = new Set<string>([excludeSlug]);
+
+  for (const slug of preferred) {
+    if (picked.length >= count) break;
+    const match = INDEX.find((e) => e.slug === slug);
+    if (match && !seen.has(match.slug)) {
+      picked.push(match);
+      seen.add(match.slug);
+    }
+  }
+
+  for (const entry of INDEX) {
+    if (picked.length >= count) break;
+    if (!seen.has(entry.slug)) {
+      picked.push(entry);
+      seen.add(entry.slug);
+    }
+  }
+
+  return picked;
 }
 
 /** Locality posts listed on the legacy Chennai category archive. */
